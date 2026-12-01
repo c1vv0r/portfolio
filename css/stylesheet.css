@@ -440,6 +440,7 @@ main {
 }
 
 #dosabt {
+    padding: 50px;
     grid-area: 2 / 1 / span 1 / span 1;
     background-color: rgb(from var(--negro) r g b / 0.2);
     width: fit-content;
@@ -447,8 +448,12 @@ main {
 }
 
 #tresabt {
+    padding: 50px;
     grid-area: 2 / 3 / span 1 / span 1;
     background-color: rgb(from var(--negro) r g b / 0.2);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
     justify-self: end;
 }
 
@@ -573,7 +578,8 @@ footer p {
     cursor: pointer;
 }
 
-.play, .playmovil {
+.play,
+.playmovil {
     opacity: 0.5;
     width: 10rem;
     height: 10rem;
