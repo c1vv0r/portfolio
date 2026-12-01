@@ -424,7 +424,7 @@ main {
     margin-left: 4vw;
     margin-right: 4vw;
     grid-template-columns: repeat(3, 30vw);
-    grid-template-rows: 450px 250px;
+    grid-template-rows: 450px 350px;
     gap: 1rem;
 }
 
