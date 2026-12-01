@@ -424,7 +424,7 @@ main {
     margin-left: 4vw;
     margin-right: 4vw;
     grid-template-columns: repeat(3, 30vw);
-    grid-template-rows: 450px 375px;
+    grid-template-rows: 450px 425px;
     gap: 1rem;
 }
 
@@ -436,25 +436,25 @@ main {
     -webkit-box-orient: vertical;
     overflow: hidden;
     text-overflow: ellipsis;
-    background-color: rgb(from var(--negro) r g b / 0.2);
+    background-color: linear-gradient(to bottom, rgb(from var(--negro) r g b / 0) 0%, rgb(from var(--negro) r g b / 0.2) 100%);
 }
 
 #dosabt {
     padding: 50px;
     grid-area: 2 / 1 / span 1 / span 1;
-    background-color: rgb(from var(--negro) r g b / 0.2);
     width: fit-content;
     justify-items: center;
+    background-color: linear-gradient(to bottom, rgb(from var(--negro) r g b / 0) 0%, rgb(from var(--negro) r g b / 0.2) 100%);
 }
 
 #tresabt {
     padding: 50px;
     grid-area: 2 / 3 / span 1 / span 1;
-    background-color: rgb(from var(--negro) r g b / 0.2);
     display: flex;
     flex-direction: column;
     justify-content: space-between;
     justify-self: end;
+    background-color: linear-gradient(to bottom, rgb(from var(--negro) r g b / 0) 0%, rgb(from var(--negro) r g b / 0.2) 100%);
 }
 
 #fondoabt {
@@ -522,7 +522,7 @@ button:hover {
 footer {
     position: absolute;
     top: 1250px;
-    background-color: rgb(from var(--negro) r g b / 0.5);
+    background-color: linear-gradient(to bottom, rgb(from var(--negro) r g b / 0) 0%, rgb(from var(--negro) r g b / 0.5) 100%);
     width: 100vw;
     justify-items: end;
     padding: 4rem;
@@ -664,7 +664,7 @@ s .imagen .doc img,
         margin-top: 100px;
         width: 90vw;
         grid-template-columns: 1fr;
-        grid-template-rows: 500px 375px 250px;
+        grid-template-rows: 500px 425px 250px;
     }
 
     #estructura p {
