@@ -424,7 +424,7 @@ main {
     margin-left: 4vw;
     margin-right: 4vw;
     grid-template-columns: repeat(3, 30vw);
-    grid-template-rows: 450px 350px;
+    grid-template-rows: 450px 360px;
     gap: 1rem;
 }
 
@@ -531,6 +531,7 @@ footer {
 footer p {
     font-family: Arial, Helvetica, sans-serif;
     font-size: 1.2rem;
+    font-weight: 300;
     text-align: right;
     width: 60vw;
     color: var(--marron);
